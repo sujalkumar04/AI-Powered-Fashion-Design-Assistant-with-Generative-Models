@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fashion-design-assistant"
+version = "0.1.0"
+description = "AI-Powered Fashion Design Assistant — generative AI for fashion ideation, design, and discovery."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sujal Kumar" }]
+keywords = [
+    "stable-diffusion", "sdxl", "controlnet", "lora", "clip",
+    "fashion-ai", "generative-ai", "rag", "fastapi", "gradio",
+]
+
+# Runtime dependencies are pinned in requirements.txt (kept in sync there to
+# allow the torch-index install flow in scripts/setup_env.sh).
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools]
+# Treat the top-level pipeline/app/api folders as packages so `pip install -e .`
+# puts the repo root on the path (no more PYTHONPATH=. needed).
+packages = ["pipelines", "api", "app", "models", "scripts"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

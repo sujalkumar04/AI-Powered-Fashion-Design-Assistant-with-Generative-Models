@@ -1,5 +1,9 @@
 # 👗 AI-Powered Fashion Design Assistant
 
+![CI](https://github.com/sujalkumar04/AI-Powered-Fashion-Design-Assistant-with-Generative-Models/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 An end-to-end platform that helps designers **ideate, generate, refine, and
 discover** fashion concepts using AI. It turns text prompts, hand-drawn
 sketches, brand references, and natural-language briefs into garment designs —
@@ -141,6 +145,9 @@ the worker, written to a shared volume, and served back by the API.
 
 This creates `.venv`, installs the correct **torch** build first, then the rest
 of `requirements.txt`, and seeds `.env` from `.env.example`.
+
+> **Tip:** `pip install -e .` (uses `pyproject.toml`) puts the repo on your path
+> so you can skip the `PYTHONPATH=.` prefix entirely. Run tests with `pytest`.
 
 > Running scripts directly requires the repo root on `PYTHONPATH`
 > (`PYTHONPATH=. python scripts/...`). Module invocations (`python -m ...`) work
@@ -309,4 +316,4 @@ and metrics-server.
 - **`PYTHONPATH=.`** is needed for direct script runs (the repo isn't pip-installed).
 
 ## License
-TBD
+Released under the [MIT License](LICENSE).

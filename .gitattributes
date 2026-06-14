@@ -1,0 +1,22 @@
+# Normalize line endings: store as LF in the repo, check out native on Windows.
+* text=auto
+
+# Always LF for these (scripts / configs that break with CRLF)
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+Dockerfile text eol=lf
+
+# Windows batch files keep CRLF
+*.bat text eol=crlf
+
+# Treat as binary (no diff/merge munging)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.safetensors binary
+*.ckpt binary
+*.pt binary
+*.pth binary
