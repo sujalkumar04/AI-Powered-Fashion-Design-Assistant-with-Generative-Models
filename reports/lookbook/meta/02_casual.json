@@ -1,0 +1,21 @@
+{
+  "id": "02_casual",
+  "label": "Casual",
+  "template": "streetwear",
+  "prompt": "a dusty pink knit sweater and joggers in brushed fleece, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, cozy loungewear, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+  "clip_caption": "dusty pink knit sweater and joggers, casual fashion",
+  "clip_score": 29.94,
+  "color_palette": [
+    "pink",
+    "gray"
+  ],
+  "occasion": "athletic",
+  "fabric": "brushed fleece",
+  "style_modifier": "cozy loungewear",
+  "seed": 1002,
+  "image_file": "images/02_casual.png",
+  "metadata": {
+    "mock": true
+  }
+}

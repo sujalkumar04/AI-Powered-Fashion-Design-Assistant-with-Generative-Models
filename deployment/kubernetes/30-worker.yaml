@@ -1,0 +1,78 @@
+# GPU-based generation pod (Celery worker running SDXL / ControlNet).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker
+  namespace: fashion
+  labels: { app: worker }
+spec:
+  # Scale by adding GPU nodes; keep replicas == available GPUs. The HPA targets
+  # the API, not this pod (generation is GPU-bound and queue-buffered by Redis).
+  replicas: 1
+  strategy: { type: Recreate }
+  selector:
+    matchLabels: { app: worker }
+  template:
+    metadata:
+      labels: { app: worker }
+    spec:
+      securityContext:
+        fsGroup: 1000
+      # Schedule onto GPU nodes. Adjust the selector to your cluster's labels,
+      # e.g. cloud.google.com/gke-accelerator, eks.amazonaws.com/capacityType,
+      # or a custom `accelerator: nvidia` node label.
+      nodeSelector:
+        accelerator: nvidia
+      tolerations:
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+      # runtimeClassName: nvidia          # uncomment if your cluster requires it
+      containers:
+        - name: worker
+          image: fashion-assistant:latest
+          imagePullPolicy: IfNotPresent
+          command:
+            - celery
+            - -A
+            - api.worker.celery_app:celery_app
+            - worker
+            - --loglevel=info
+            - --concurrency=1             # one generation at a time per GPU
+          envFrom:
+            - configMapRef: { name: fashion-config }
+            - secretRef:    { name: fashion-secrets }
+          env:
+            - { name: NVIDIA_VISIBLE_DEVICES, value: "all" }
+            - { name: NVIDIA_DRIVER_CAPABILITIES, value: "compute,utility" }
+          resources:
+            requests:
+              cpu: "2"
+              memory: "8Gi"
+              nvidia.com/gpu: "1"
+            limits:
+              cpu: "4"
+              memory: "16Gi"
+              nvidia.com/gpu: "1"         # GPU requests must equal limits
+          livenessProbe:
+            exec:
+              command:
+                - celery
+                - -A
+                - api.worker.celery_app:celery_app
+                - inspect
+                - ping
+            initialDelaySeconds: 60
+            periodSeconds: 60
+            timeoutSeconds: 15
+          volumeMounts:
+            - { name: data,   mountPath: /app/data }
+            - { name: models, mountPath: /app/models }
+            - { name: dshm,   mountPath: /dev/shm }   # PyTorch dataloader shm
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: fashion-data }
+        - name: models
+          persistentVolumeClaim: { claimName: fashion-models }
+        - name: dshm
+          emptyDir: { medium: Memory, sizeLimit: 2Gi }

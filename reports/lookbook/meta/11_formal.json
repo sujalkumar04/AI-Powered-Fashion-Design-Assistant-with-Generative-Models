@@ -1,0 +1,21 @@
+{
+  "id": "11_formal",
+  "label": "Formal",
+  "template": "formal",
+  "prompt": "a slate gray blazer and trousers in pinstripe wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, double-breasted heritage, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "slate gray blazer and trousers, formal fashion",
+  "clip_score": 27.53,
+  "color_palette": [
+    "gray",
+    "black"
+  ],
+  "occasion": "formal / work",
+  "fabric": "pinstripe wool",
+  "style_modifier": "double-breasted heritage",
+  "seed": 1011,
+  "image_file": "images/11_formal.png",
+  "metadata": {
+    "mock": true
+  }
+}

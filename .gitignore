@@ -1,0 +1,87 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Environments & secrets ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# ---- Data (tracked via DVC / external storage, not git) ----
+data/raw/*
+data/processed/*
+data/interim/*
+data/external/*
+!data/**/.gitkeep
+
+# ---- Models & checkpoints ----
+models/checkpoints/*
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.h5
+*.pb
+!models/checkpoints/.gitkeep
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ---- ML experiment tracking ----
+mlruns/
+wandb/
+.dvc/cache/
+lightning_logs/
+
+# ---- Testing & coverage ----
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Frontend ----
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Deployment ----
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+logs/
+*.log

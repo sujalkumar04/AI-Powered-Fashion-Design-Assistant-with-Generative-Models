@@ -1,0 +1,21 @@
+{
+  "id": "19_activewear",
+  "label": "Activewear",
+  "template": "activewear",
+  "prompt": "a coral leggings and crop in moisture-wicking lycra, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, retro 80s aerobics, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, gown, suit, heavy embroidery",
+  "clip_caption": "coral leggings and crop, activewear fashion",
+  "clip_score": 27.29,
+  "color_palette": [
+    "orange",
+    "pink"
+  ],
+  "occasion": "athletic",
+  "fabric": "moisture-wicking lycra",
+  "style_modifier": "retro 80s aerobics",
+  "seed": 1019,
+  "image_file": "images/19_activewear.png",
+  "metadata": {
+    "mock": true
+  }
+}

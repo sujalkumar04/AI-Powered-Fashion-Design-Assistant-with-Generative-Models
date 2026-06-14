@@ -1,0 +1,21 @@
+{
+  "id": "15_evening",
+  "label": "Evening",
+  "template": "dress",
+  "prompt": "a midnight black cocktail dress made of sequin mesh, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, art-deco sparkle, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "midnight black cocktail dress, evening fashion",
+  "clip_score": 31.25,
+  "color_palette": [
+    "black",
+    "gold"
+  ],
+  "occasion": "evening / party",
+  "fabric": "sequin mesh",
+  "style_modifier": "art-deco sparkle",
+  "seed": 1015,
+  "image_file": "images/15_evening.png",
+  "metadata": {
+    "mock": true
+  }
+}

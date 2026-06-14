@@ -1,0 +1,21 @@
+{
+  "id": "05_streetwear",
+  "label": "Streetwear",
+  "template": "streetwear",
+  "prompt": "a electric blue track jacket in mesh and twill, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, graffiti color-block, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+  "clip_caption": "electric blue track jacket, streetwear fashion",
+  "clip_score": 22.11,
+  "color_palette": [
+    "blue",
+    "black"
+  ],
+  "occasion": "athletic",
+  "fabric": "mesh and twill",
+  "style_modifier": "graffiti color-block",
+  "seed": 1005,
+  "image_file": "images/05_streetwear.png",
+  "metadata": {
+    "mock": true
+  }
+}

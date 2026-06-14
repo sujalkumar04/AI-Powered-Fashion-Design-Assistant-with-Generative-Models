@@ -1,0 +1,21 @@
+{
+  "id": "08_ethnic",
+  "label": "Ethnic",
+  "template": "ethnic",
+  "prompt": "a emerald green draped saree in kanjivaram silk with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, South Indian temple styling, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+  "clip_caption": "emerald green draped saree, ethnic fashion",
+  "clip_score": 26.24,
+  "color_palette": [
+    "green",
+    "gold"
+  ],
+  "occasion": "festive / ethnic",
+  "fabric": "kanjivaram silk",
+  "style_modifier": "South Indian temple styling",
+  "seed": 1008,
+  "image_file": "images/08_ethnic.png",
+  "metadata": {
+    "mock": true
+  }
+}

@@ -1,0 +1,42 @@
+# Persistent storage.
+#
+# `data` and `models` are ReadWriteMany because they are shared across the API,
+# worker, and Gradio pods (the worker writes generated images / the API serves
+# them; all pods read the same model cache). This REQUIRES a RWX-capable
+# StorageClass (e.g. NFS, AWS EFS, GCP Filestore, Azure Files, CephFS).
+# Replace `storageClassName` accordingly.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: fashion-data
+  namespace: fashion
+spec:
+  accessModes: ["ReadWriteMany"]
+  storageClassName: standard-rwx   # <-- set to a RWX StorageClass in your cluster
+  resources:
+    requests:
+      storage: 20Gi
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: fashion-models
+  namespace: fashion
+spec:
+  accessModes: ["ReadWriteMany"]
+  storageClassName: standard-rwx   # <-- set to a RWX StorageClass in your cluster
+  resources:
+    requests:
+      storage: 60Gi
+---
+# Redis persistence is single-writer, so ReadWriteOnce is fine.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: redis-data
+  namespace: fashion
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 2Gi

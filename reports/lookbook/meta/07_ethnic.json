@@ -1,0 +1,21 @@
+{
+  "id": "07_ethnic",
+  "label": "Ethnic",
+  "template": "ethnic",
+  "prompt": "a royal blue anarkali gown in georgette with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, contemporary indo-western, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+  "clip_caption": "royal blue anarkali gown, ethnic fashion",
+  "clip_score": 23.26,
+  "color_palette": [
+    "navy",
+    "gold"
+  ],
+  "occasion": "festive / ethnic",
+  "fabric": "georgette",
+  "style_modifier": "contemporary indo-western",
+  "seed": 1007,
+  "image_file": "images/07_ethnic.png",
+  "metadata": {
+    "mock": true
+  }
+}

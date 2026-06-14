@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: fashion
+  labels: { app: api }
+spec:
+  replicas: 2                            # baseline; HPA manages scaling
+  selector:
+    matchLabels: { app: api }
+  template:
+    metadata:
+      labels: { app: api }
+    spec:
+      securityContext:
+        fsGroup: 1000                    # write access to RWX volumes
+      containers:
+        - name: api
+          image: fashion-assistant:latest
+          imagePullPolicy: IfNotPresent
+          command: ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef: { name: fashion-config }
+            - secretRef:    { name: fashion-secrets }
+          resources:
+            # API also runs CLIP retrieval on CPU, hence the generous memory.
+            requests: { cpu: "500m", memory: "2Gi" }
+            limits:   { cpu: "2",    memory: "4Gi" }
+          readinessProbe:
+            httpGet: { path: /health, port: 8000 }
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: { path: /health, port: 8000 }
+            initialDelaySeconds: 30
+            periodSeconds: 20
+          volumeMounts:
+            - { name: data,   mountPath: /app/data }
+            - { name: models, mountPath: /app/models }
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: fashion-data }
+        - name: models
+          persistentVolumeClaim: { claimName: fashion-models }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: fashion
+  labels: { app: api }
+spec:
+  type: ClusterIP
+  selector: { app: api }
+  ports:
+    - { name: http, port: 8000, targetPort: 8000 }

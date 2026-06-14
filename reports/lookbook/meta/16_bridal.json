@@ -1,0 +1,21 @@
+{
+  "id": "16_bridal",
+  "label": "Bridal",
+  "template": "bridal",
+  "prompt": "a ivory white ball gown in lace and tulle, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, romantic cathedral train, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "ivory white ball gown, bridal fashion",
+  "clip_score": 23.34,
+  "color_palette": [
+    "white",
+    "beige"
+  ],
+  "occasion": "bridal",
+  "fabric": "lace and tulle",
+  "style_modifier": "romantic cathedral train",
+  "seed": 1016,
+  "image_file": "images/16_bridal.png",
+  "metadata": {
+    "mock": true
+  }
+}

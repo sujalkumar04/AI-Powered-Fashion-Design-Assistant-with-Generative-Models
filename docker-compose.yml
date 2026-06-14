@@ -1,0 +1,100 @@
+# ============================================================
+# AI-Powered Fashion Design Assistant — service stack.
+#
+#   redis   : Celery broker + result backend + rate-limit store
+#   api     : FastAPI app (enqueues heavy work)
+#   worker  : Celery worker (runs SDXL / ControlNet generation)
+#   gradio  : Gradio multi-tab UI
+#
+# CPU (default):
+#   docker compose up --build
+#
+# GPU passthrough (CUDA torch + device reservations):
+#   TORCH_VARIANT=cu121 docker compose \
+#       -f docker-compose.yml -f docker-compose.gpu.yml up --build
+#
+# Requires the NVIDIA Container Toolkit on the host for GPU mode.
+# ============================================================
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: deployment/docker/Dockerfile
+    args:
+      BASE_IMAGE: ${BASE_IMAGE:-python:3.11-slim}
+      TORCH_VARIANT: ${TORCH_VARIANT:-cpu}
+  image: fashion-assistant:${TAG:-latest}
+  environment: &app-env
+    REDIS_URL: redis://redis:6379
+    OUTPUT_DIR: /app/data/processed/outputs
+    UPLOAD_DIR: /app/data/processed/uploads
+    CHROMA_DIR: /app/data/processed/chroma
+    FASHION_CHROMA_DIR: /app/data/processed/chroma
+    HF_HOME: /models/hf
+    PYTHONPATH: /app
+  volumes:
+    - ./data:/app/data
+    - ./models:/app/models
+    - hf-cache:/models/hf
+  depends_on:
+    redis:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "60", "1", "--appendonly", "no"]
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  api:
+    <<: *app
+    command: ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  worker:
+    <<: *app
+    command:
+      - celery
+      - -A
+      - api.worker.celery_app:celery_app
+      - worker
+      - --loglevel=info
+      - --concurrency=1          # one GPU task at a time
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A api.worker.celery_app:celery_app inspect ping -d celery@$$HOSTNAME"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  gradio:
+    <<: *app
+    command: ["python", "-m", "app.gradio_app", "--host", "0.0.0.0", "--port", "7860"]
+    environment:
+      <<: *app-env
+      API_URL: http://api:8000
+    ports:
+      - "${GRADIO_PORT:-7860}:7860"
+    depends_on:
+      redis:
+        condition: service_healthy
+      api:
+        condition: service_started
+
+volumes:
+  hf-cache:

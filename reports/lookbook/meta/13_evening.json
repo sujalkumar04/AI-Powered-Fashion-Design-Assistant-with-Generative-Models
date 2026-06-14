@@ -1,0 +1,21 @@
+{
+  "id": "13_evening",
+  "label": "Evening",
+  "template": "dress",
+  "prompt": "a emerald green A-line evening gown made of silk satin, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, haute couture drape, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "emerald green A-line evening gown, evening fashion",
+  "clip_score": 27.52,
+  "color_palette": [
+    "green",
+    "black"
+  ],
+  "occasion": "evening / party",
+  "fabric": "silk satin",
+  "style_modifier": "haute couture drape",
+  "seed": 1013,
+  "image_file": "images/13_evening.png",
+  "metadata": {
+    "mock": true
+  }
+}

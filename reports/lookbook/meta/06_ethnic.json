@@ -1,0 +1,21 @@
+{
+  "id": "06_ethnic",
+  "label": "Ethnic",
+  "template": "ethnic",
+  "prompt": "a deep maroon and gold embroidered lehenga in silk with zari with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, Banarasi hand embroidery, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+  "clip_caption": "deep maroon and gold embroidered lehenga, ethnic fashion",
+  "clip_score": 29.66,
+  "color_palette": [
+    "maroon",
+    "gold"
+  ],
+  "occasion": "bridal",
+  "fabric": "silk with zari",
+  "style_modifier": "Banarasi hand embroidery",
+  "seed": 1006,
+  "image_file": "images/06_ethnic.png",
+  "metadata": {
+    "mock": true
+  }
+}

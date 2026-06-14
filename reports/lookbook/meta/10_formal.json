@@ -1,0 +1,21 @@
+{
+  "id": "10_formal",
+  "label": "Formal",
+  "template": "formal",
+  "prompt": "a navy blue tailored suit in fine wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, power-dressing structured, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "navy blue tailored suit, formal fashion",
+  "clip_score": 30.62,
+  "color_palette": [
+    "navy",
+    "white"
+  ],
+  "occasion": "formal / work",
+  "fabric": "fine wool",
+  "style_modifier": "power-dressing structured",
+  "seed": 1010,
+  "image_file": "images/10_formal.png",
+  "metadata": {
+    "mock": true
+  }
+}

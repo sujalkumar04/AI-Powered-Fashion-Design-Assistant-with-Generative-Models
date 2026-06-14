@@ -1,0 +1,41 @@
+# VCS / editor
+.git
+.gitignore
+.idea
+.vscode
+.claude
+
+# Python caches / envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Large artifacts — mounted as volumes, never baked into the image
+data/
+models/
+reports/
+mlruns/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Frontend build output
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Misc
+*.log
+.env
+.env.*
+!.env.example
+docker-compose*.yml
+deployment/docker/Dockerfile

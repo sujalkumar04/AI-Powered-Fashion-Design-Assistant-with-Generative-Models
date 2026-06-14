@@ -1,0 +1,21 @@
+{
+  "id": "14_evening",
+  "label": "Evening",
+  "template": "dress",
+  "prompt": "a ruby red mermaid gown made of velvet, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, old-Hollywood glamour, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "ruby red mermaid gown, evening fashion",
+  "clip_score": 32.3,
+  "color_palette": [
+    "red",
+    "black"
+  ],
+  "occasion": "evening / party",
+  "fabric": "velvet",
+  "style_modifier": "old-Hollywood glamour",
+  "seed": 1014,
+  "image_file": "images/14_evening.png",
+  "metadata": {
+    "mock": true
+  }
+}

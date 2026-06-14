@@ -1,0 +1,464 @@
+[
+  {
+    "id": "00_casual",
+    "label": "Casual",
+    "template": "streetwear",
+    "prompt": "a washed indigo denim jacket and tee in soft denim, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, relaxed weekend fit, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "washed indigo denim jacket and tee, casual fashion",
+    "clip_score": 31.93,
+    "color_palette": [
+      "navy",
+      "white"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "soft denim",
+    "style_modifier": "relaxed weekend fit",
+    "seed": 1000,
+    "image_file": "images/00_casual.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "01_casual",
+    "label": "Casual",
+    "template": "streetwear",
+    "prompt": "a sage green oversized t-shirt dress in cotton jersey, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, minimalist everyday, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "sage green oversized t-shirt dress, casual fashion",
+    "clip_score": 33.75,
+    "color_palette": [
+      "olive",
+      "beige"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "cotton jersey",
+    "style_modifier": "minimalist everyday",
+    "seed": 1001,
+    "image_file": "images/01_casual.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "02_casual",
+    "label": "Casual",
+    "template": "streetwear",
+    "prompt": "a dusty pink knit sweater and joggers in brushed fleece, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, cozy loungewear, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "dusty pink knit sweater and joggers, casual fashion",
+    "clip_score": 29.94,
+    "color_palette": [
+      "pink",
+      "gray"
+    ],
+    "occasion": "athletic",
+    "fabric": "brushed fleece",
+    "style_modifier": "cozy loungewear",
+    "seed": 1002,
+    "image_file": "images/02_casual.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "03_streetwear",
+    "label": "Streetwear",
+    "template": "streetwear",
+    "prompt": "a charcoal black cargo hoodie set in heavyweight cotton, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, techwear utilitarian, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "charcoal black cargo hoodie set, streetwear fashion",
+    "clip_score": 26.74,
+    "color_palette": [
+      "black",
+      "gray"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "heavyweight cotton",
+    "style_modifier": "techwear utilitarian",
+    "seed": 1003,
+    "image_file": "images/03_streetwear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "04_streetwear",
+    "label": "Streetwear",
+    "template": "streetwear",
+    "prompt": "a burnt orange windbreaker and shorts in nylon ripstop, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, Y2K retro graphic, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "burnt orange windbreaker and shorts, streetwear fashion",
+    "clip_score": 32.64,
+    "color_palette": [
+      "orange",
+      "brown"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "nylon ripstop",
+    "style_modifier": "Y2K retro graphic",
+    "seed": 1004,
+    "image_file": "images/04_streetwear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "05_streetwear",
+    "label": "Streetwear",
+    "template": "streetwear",
+    "prompt": "a electric blue track jacket in mesh and twill, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, graffiti color-block, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+    "clip_caption": "electric blue track jacket, streetwear fashion",
+    "clip_score": 22.11,
+    "color_palette": [
+      "blue",
+      "black"
+    ],
+    "occasion": "athletic",
+    "fabric": "mesh and twill",
+    "style_modifier": "graffiti color-block",
+    "seed": 1005,
+    "image_file": "images/05_streetwear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "06_ethnic",
+    "label": "Ethnic",
+    "template": "ethnic",
+    "prompt": "a deep maroon and gold embroidered lehenga in silk with zari with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, Banarasi hand embroidery, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+    "clip_caption": "deep maroon and gold embroidered lehenga, ethnic fashion",
+    "clip_score": 29.66,
+    "color_palette": [
+      "maroon",
+      "gold"
+    ],
+    "occasion": "bridal",
+    "fabric": "silk with zari",
+    "style_modifier": "Banarasi hand embroidery",
+    "seed": 1006,
+    "image_file": "images/06_ethnic.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "07_ethnic",
+    "label": "Ethnic",
+    "template": "ethnic",
+    "prompt": "a royal blue anarkali gown in georgette with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, contemporary indo-western, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+    "clip_caption": "royal blue anarkali gown, ethnic fashion",
+    "clip_score": 23.26,
+    "color_palette": [
+      "navy",
+      "gold"
+    ],
+    "occasion": "festive / ethnic",
+    "fabric": "georgette",
+    "style_modifier": "contemporary indo-western",
+    "seed": 1007,
+    "image_file": "images/07_ethnic.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "08_ethnic",
+    "label": "Ethnic",
+    "template": "ethnic",
+    "prompt": "a emerald green draped saree in kanjivaram silk with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, South Indian temple styling, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+    "clip_caption": "emerald green draped saree, ethnic fashion",
+    "clip_score": 26.24,
+    "color_palette": [
+      "green",
+      "gold"
+    ],
+    "occasion": "festive / ethnic",
+    "fabric": "kanjivaram silk",
+    "style_modifier": "South Indian temple styling",
+    "seed": 1008,
+    "image_file": "images/08_ethnic.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "09_ethnic",
+    "label": "Ethnic",
+    "template": "ethnic",
+    "prompt": "a ivory and rose kurta set in chikankari cotton with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, pastel festive, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, western suit, jeans, casual t-shirt",
+    "clip_caption": "ivory and rose kurta set, ethnic fashion",
+    "clip_score": 24.9,
+    "color_palette": [
+      "beige",
+      "pink"
+    ],
+    "occasion": "festive / ethnic",
+    "fabric": "chikankari cotton",
+    "style_modifier": "pastel festive",
+    "seed": 1009,
+    "image_file": "images/09_ethnic.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "10_formal",
+    "label": "Formal",
+    "template": "formal",
+    "prompt": "a navy blue tailored suit in fine wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, power-dressing structured, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "navy blue tailored suit, formal fashion",
+    "clip_score": 30.62,
+    "color_palette": [
+      "navy",
+      "white"
+    ],
+    "occasion": "formal / work",
+    "fabric": "fine wool",
+    "style_modifier": "power-dressing structured",
+    "seed": 1010,
+    "image_file": "images/10_formal.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "11_formal",
+    "label": "Formal",
+    "template": "formal",
+    "prompt": "a slate gray blazer and trousers in pinstripe wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, double-breasted heritage, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "slate gray blazer and trousers, formal fashion",
+    "clip_score": 27.53,
+    "color_palette": [
+      "gray",
+      "black"
+    ],
+    "occasion": "formal / work",
+    "fabric": "pinstripe wool",
+    "style_modifier": "double-breasted heritage",
+    "seed": 1011,
+    "image_file": "images/11_formal.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "12_formal",
+    "label": "Formal",
+    "template": "formal",
+    "prompt": "a camel belted pantsuit in crepe, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, minimal monochrome, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "camel belted pantsuit, formal fashion",
+    "clip_score": 29.06,
+    "color_palette": [
+      "beige",
+      "brown"
+    ],
+    "occasion": "formal / work",
+    "fabric": "crepe",
+    "style_modifier": "minimal monochrome",
+    "seed": 1012,
+    "image_file": "images/12_formal.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "13_evening",
+    "label": "Evening",
+    "template": "dress",
+    "prompt": "a emerald green A-line evening gown made of silk satin, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, haute couture drape, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "emerald green A-line evening gown, evening fashion",
+    "clip_score": 27.52,
+    "color_palette": [
+      "green",
+      "black"
+    ],
+    "occasion": "evening / party",
+    "fabric": "silk satin",
+    "style_modifier": "haute couture drape",
+    "seed": 1013,
+    "image_file": "images/13_evening.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "14_evening",
+    "label": "Evening",
+    "template": "dress",
+    "prompt": "a ruby red mermaid gown made of velvet, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, old-Hollywood glamour, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "ruby red mermaid gown, evening fashion",
+    "clip_score": 32.3,
+    "color_palette": [
+      "red",
+      "black"
+    ],
+    "occasion": "evening / party",
+    "fabric": "velvet",
+    "style_modifier": "old-Hollywood glamour",
+    "seed": 1014,
+    "image_file": "images/14_evening.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "15_evening",
+    "label": "Evening",
+    "template": "dress",
+    "prompt": "a midnight black cocktail dress made of sequin mesh, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, art-deco sparkle, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "midnight black cocktail dress, evening fashion",
+    "clip_score": 31.25,
+    "color_palette": [
+      "black",
+      "gold"
+    ],
+    "occasion": "evening / party",
+    "fabric": "sequin mesh",
+    "style_modifier": "art-deco sparkle",
+    "seed": 1015,
+    "image_file": "images/15_evening.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "16_bridal",
+    "label": "Bridal",
+    "template": "bridal",
+    "prompt": "a ivory white ball gown in lace and tulle, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, romantic cathedral train, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "ivory white ball gown, bridal fashion",
+    "clip_score": 23.34,
+    "color_palette": [
+      "white",
+      "beige"
+    ],
+    "occasion": "bridal",
+    "fabric": "lace and tulle",
+    "style_modifier": "romantic cathedral train",
+    "seed": 1016,
+    "image_file": "images/16_bridal.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "17_bridal",
+    "label": "Bridal",
+    "template": "bridal",
+    "prompt": "a blush A-line bridal dress in organza, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, boho floral appliqu\u00e9, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "blush A-line bridal dress, bridal fashion",
+    "clip_score": 27.3,
+    "color_palette": [
+      "pink",
+      "white"
+    ],
+    "occasion": "bridal",
+    "fabric": "organza",
+    "style_modifier": "boho floral appliqu\u00e9",
+    "seed": 1017,
+    "image_file": "images/17_bridal.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "18_activewear",
+    "label": "Activewear",
+    "template": "activewear",
+    "prompt": "a slate teal sports set in performance knit, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, seamless compression, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, gown, suit, heavy embroidery",
+    "clip_caption": "slate teal sports set, activewear fashion",
+    "clip_score": 32.33,
+    "color_palette": [
+      "teal",
+      "black"
+    ],
+    "occasion": "athletic",
+    "fabric": "performance knit",
+    "style_modifier": "seamless compression",
+    "seed": 1018,
+    "image_file": "images/18_activewear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "19_activewear",
+    "label": "Activewear",
+    "template": "activewear",
+    "prompt": "a coral leggings and crop in moisture-wicking lycra, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, retro 80s aerobics, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, gown, suit, heavy embroidery",
+    "clip_caption": "coral leggings and crop, activewear fashion",
+    "clip_score": 27.29,
+    "color_palette": [
+      "orange",
+      "pink"
+    ],
+    "occasion": "athletic",
+    "fabric": "moisture-wicking lycra",
+    "style_modifier": "retro 80s aerobics",
+    "seed": 1019,
+    "image_file": "images/19_activewear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "20_outerwear",
+    "label": "Outerwear",
+    "template": "outerwear",
+    "prompt": "a camel tan trench coat in gabardine, structured drape, belted waist, autumn street setting, natural light, longline belted trench, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "camel tan trench coat, outerwear fashion",
+    "clip_score": 33.91,
+    "color_palette": [
+      "beige",
+      "brown"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "gabardine",
+    "style_modifier": "longline belted trench",
+    "seed": 1020,
+    "image_file": "images/20_outerwear.png",
+    "metadata": {
+      "mock": true
+    }
+  },
+  {
+    "id": "21_outerwear",
+    "label": "Outerwear",
+    "template": "outerwear",
+    "prompt": "a forest green puffer jacket in quilted nylon, structured drape, belted waist, autumn street setting, natural light, oversized puffer, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+    "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+    "clip_caption": "forest green puffer jacket, outerwear fashion",
+    "clip_score": 22.24,
+    "color_palette": [
+      "green",
+      "black"
+    ],
+    "occasion": "casual / everyday",
+    "fabric": "quilted nylon",
+    "style_modifier": "oversized puffer",
+    "seed": 1021,
+    "image_file": "images/21_outerwear.png",
+    "metadata": {
+      "mock": true
+    }
+  }
+]

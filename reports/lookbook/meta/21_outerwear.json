@@ -1,0 +1,21 @@
+{
+  "id": "21_outerwear",
+  "label": "Outerwear",
+  "template": "outerwear",
+  "prompt": "a forest green puffer jacket in quilted nylon, structured drape, belted waist, autumn street setting, natural light, oversized puffer, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "forest green puffer jacket, outerwear fashion",
+  "clip_score": 22.24,
+  "color_palette": [
+    "green",
+    "black"
+  ],
+  "occasion": "casual / everyday",
+  "fabric": "quilted nylon",
+  "style_modifier": "oversized puffer",
+  "seed": 1021,
+  "image_file": "images/21_outerwear.png",
+  "metadata": {
+    "mock": true
+  }
+}

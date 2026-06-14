@@ -1,0 +1,21 @@
+{
+  "id": "17_bridal",
+  "label": "Bridal",
+  "template": "bridal",
+  "prompt": "a blush A-line bridal dress in organza, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, boho floral appliqu\u00e9, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "blush A-line bridal dress, bridal fashion",
+  "clip_score": 27.3,
+  "color_palette": [
+    "pink",
+    "white"
+  ],
+  "occasion": "bridal",
+  "fabric": "organza",
+  "style_modifier": "boho floral appliqu\u00e9",
+  "seed": 1017,
+  "image_file": "images/17_bridal.png",
+  "metadata": {
+    "mock": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "18_activewear",
+  "label": "Activewear",
+  "template": "activewear",
+  "prompt": "a slate teal sports set in performance knit, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, seamless compression, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, gown, suit, heavy embroidery",
+  "clip_caption": "slate teal sports set, activewear fashion",
+  "clip_score": 32.33,
+  "color_palette": [
+    "teal",
+    "black"
+  ],
+  "occasion": "athletic",
+  "fabric": "performance knit",
+  "style_modifier": "seamless compression",
+  "seed": 1018,
+  "image_file": "images/18_activewear.png",
+  "metadata": {
+    "mock": true
+  }
+}

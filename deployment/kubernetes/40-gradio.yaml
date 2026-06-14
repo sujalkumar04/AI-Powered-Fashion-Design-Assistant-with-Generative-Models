@@ -1,0 +1,68 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gradio
+  namespace: fashion
+  labels: { app: gradio }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: gradio }
+  template:
+    metadata:
+      labels: { app: gradio }
+    spec:
+      securityContext:
+        fsGroup: 1000
+      # NOTE: the Gradio app currently runs generation IN-PROCESS, so for the
+      # Sketch2Design / StyleMixer tabs it needs a GPU too. To avoid a second
+      # GPU, point its tabs at the API service (API_URL) instead. As-is, the
+      # WardrobeGen (retrieval) tab works on CPU. Uncomment the GPU block below
+      # if you want in-process generation here.
+      # nodeSelector: { accelerator: nvidia }
+      # tolerations:
+      #   - { key: "nvidia.com/gpu", operator: "Exists", effect: "NoSchedule" }
+      containers:
+        - name: gradio
+          image: fashion-assistant:latest
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "app.gradio_app", "--host", "0.0.0.0", "--port", "7860"]
+          ports:
+            - containerPort: 7860
+          envFrom:
+            - configMapRef: { name: fashion-config }
+            - secretRef:    { name: fashion-secrets }
+          env:
+            - { name: API_URL, value: "http://api:8000" }
+          resources:
+            requests: { cpu: "250m", memory: "1Gi" }
+            limits:   { cpu: "1",    memory: "3Gi" }
+            # For in-process generation add:  nvidia.com/gpu: "1"  (req == lim)
+          readinessProbe:
+            httpGet: { path: /, port: 7860 }
+            initialDelaySeconds: 20
+            periodSeconds: 15
+          livenessProbe:
+            httpGet: { path: /, port: 7860 }
+            initialDelaySeconds: 40
+            periodSeconds: 30
+          volumeMounts:
+            - { name: data,   mountPath: /app/data }
+            - { name: models, mountPath: /app/models }
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: fashion-data }
+        - name: models
+          persistentVolumeClaim: { claimName: fashion-models }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: gradio
+  namespace: fashion
+  labels: { app: gradio }
+spec:
+  type: ClusterIP
+  selector: { app: gradio }
+  ports:
+    - { name: http, port: 7860, targetPort: 7860 }

@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Fashion Lookbook</title>
+<style>
+  :root { --bg:#0f1115; --card:#1a1d24; --muted:#8a93a6; --fg:#eef1f6; --accent:#e85d9c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+  header { padding:32px 28px 20px; border-bottom:1px solid #262a33; }
+  header h1 { margin:0 0 6px; font-size:26px; letter-spacing:.3px; }
+  header p { margin:2px 0; color:var(--muted); font-size:14px; }
+  .grid { display:grid; gap:20px; padding:28px;
+          grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+  .card { background:var(--card); border:1px solid #262a33; border-radius:14px;
+          overflow:hidden; display:flex; flex-direction:column;
+          transition:transform .15s ease, box-shadow .15s ease; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  .imgwrap { position:relative; aspect-ratio:1/1; background:#000; }
+  .imgwrap img { width:100%; height:100%; object-fit:cover; display:block; }
+  .badge { position:absolute; top:10px; left:10px; background:var(--accent);
+           color:#fff; font-size:11px; font-weight:600; padding:4px 10px;
+           border-radius:999px; text-transform:uppercase; letter-spacing:.4px; }
+  .body { padding:14px 14px 16px; display:flex; flex-direction:column; gap:10px; }
+  .row { display:flex; justify-content:space-between; align-items:center;
+         font-size:12px; color:var(--muted); }
+  .occasion { color:#cfd6e4; font-weight:600; }
+  .palette { display:flex; gap:6px; }
+  .sw { width:18px; height:18px; border-radius:5px; border:1px solid #00000055; }
+  .prompt { font-size:12.5px; line-height:1.45; color:#c3cad8; margin:0;
+            display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical;
+            overflow:hidden; }
+  .score { display:flex; align-items:center; gap:8px; }
+  .bar { flex:1; height:6px; background:#2b2f39; border-radius:999px; overflow:hidden; }
+  .fill { height:100%; background:linear-gradient(90deg,#5d7ce8,#e85d9c); }
+  .num { font-size:11px; color:var(--muted); white-space:nowrap; }
+  footer { padding:18px 28px 40px; color:var(--muted); font-size:12px;
+           border-top:1px solid #262a33; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>👗 AI-Generated Fashion Lookbook</h1>
+    <p>22 designs · avg CLIP score 28.4</p>
+    <p>Activewear (2) · Bridal (2) · Casual (3) · Ethnic (4) · Evening (3) · Formal (3) · Outerwear (2) · Streetwear (3)</p>
+  </header>
+  <main class="grid">
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/00_casual.png" alt="Casual design" loading="lazy">
+          <span class="badge">Casual</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1000</span></div>
+          <div class="palette"><span class="sw" style="background:#1e285a" title="navy"></span><span class="sw" style="background:#f0f0f0" title="white"></span></div>
+          <p class="prompt" title="a washed indigo denim jacket and tee in soft denim, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, relaxed weekend fit, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a washed indigo denim jacket and tee in soft denim, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, relaxed weekend fit, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:68%"></div></div>
+            <span class="num">CLIP 31.9</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/01_casual.png" alt="Casual design" loading="lazy">
+          <span class="badge">Casual</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1001</span></div>
+          <div class="palette"><span class="sw" style="background:#6e7832" title="olive"></span><span class="sw" style="background:#dcc8a0" title="beige"></span></div>
+          <p class="prompt" title="a sage green oversized t-shirt dress in cotton jersey, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, minimalist everyday, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a sage green oversized t-shirt dress in cotton jersey, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, minimalist everyday, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:75%"></div></div>
+            <span class="num">CLIP 33.8</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/02_casual.png" alt="Casual design" loading="lazy">
+          <span class="badge">Casual</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">athletic</span>
+            <span class="seed">seed 1002</span></div>
+          <div class="palette"><span class="sw" style="background:#eb96b9" title="pink"></span><span class="sw" style="background:#808080" title="gray"></span></div>
+          <p class="prompt" title="a dusty pink knit sweater and joggers in brushed fleece, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, cozy loungewear, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a dusty pink knit sweater and joggers in brushed fleece, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, cozy loungewear, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:60%"></div></div>
+            <span class="num">CLIP 29.9</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/03_streetwear.png" alt="Streetwear design" loading="lazy">
+          <span class="badge">Streetwear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1003</span></div>
+          <div class="palette"><span class="sw" style="background:#141414" title="black"></span><span class="sw" style="background:#808080" title="gray"></span></div>
+          <p class="prompt" title="a charcoal black cargo hoodie set in heavyweight cotton, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, techwear utilitarian, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a charcoal black cargo hoodie set in heavyweight cotton, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, techwear utilitarian, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:47%"></div></div>
+            <span class="num">CLIP 26.7</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/04_streetwear.png" alt="Streetwear design" loading="lazy">
+          <span class="badge">Streetwear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1004</span></div>
+          <div class="palette"><span class="sw" style="background:#eb8c28" title="orange"></span><span class="sw" style="background:#78502d" title="brown"></span></div>
+          <p class="prompt" title="a burnt orange windbreaker and shorts in nylon ripstop, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, Y2K retro graphic, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a burnt orange windbreaker and shorts in nylon ripstop, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, Y2K retro graphic, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:71%"></div></div>
+            <span class="num">CLIP 32.6</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/05_streetwear.png" alt="Streetwear design" loading="lazy">
+          <span class="badge">Streetwear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">athletic</span>
+            <span class="seed">seed 1005</span></div>
+          <div class="palette"><span class="sw" style="background:#2d50c8" title="blue"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a electric blue track jacket in mesh and twill, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, graffiti color-block, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a electric blue track jacket in mesh and twill, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, graffiti color-block, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:28%"></div></div>
+            <span class="num">CLIP 22.1</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/06_ethnic.png" alt="Ethnic design" loading="lazy">
+          <span class="badge">Ethnic</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">bridal</span>
+            <span class="seed">seed 1006</span></div>
+          <div class="palette"><span class="sw" style="background:#6e141e" title="maroon"></span><span class="sw" style="background:#c8aa46" title="gold"></span></div>
+          <p class="prompt" title="a deep maroon and gold embroidered lehenga in silk with zari with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, Banarasi hand embroidery, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a deep maroon and gold embroidered lehenga in silk with zari with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, Banarasi hand embroidery, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:59%"></div></div>
+            <span class="num">CLIP 29.7</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/07_ethnic.png" alt="Ethnic design" loading="lazy">
+          <span class="badge">Ethnic</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">festive / ethnic</span>
+            <span class="seed">seed 1007</span></div>
+          <div class="palette"><span class="sw" style="background:#1e285a" title="navy"></span><span class="sw" style="background:#c8aa46" title="gold"></span></div>
+          <p class="prompt" title="a royal blue anarkali gown in georgette with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, contemporary indo-western, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a royal blue anarkali gown in georgette with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, contemporary indo-western, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:33%"></div></div>
+            <span class="num">CLIP 23.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/08_ethnic.png" alt="Ethnic design" loading="lazy">
+          <span class="badge">Ethnic</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">festive / ethnic</span>
+            <span class="seed">seed 1008</span></div>
+          <div class="palette"><span class="sw" style="background:#32963c" title="green"></span><span class="sw" style="background:#c8aa46" title="gold"></span></div>
+          <p class="prompt" title="a emerald green draped saree in kanjivaram silk with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, South Indian temple styling, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a emerald green draped saree in kanjivaram silk with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, South Indian temple styling, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:45%"></div></div>
+            <span class="num">CLIP 26.2</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/09_ethnic.png" alt="Ethnic design" loading="lazy">
+          <span class="badge">Ethnic</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">festive / ethnic</span>
+            <span class="seed">seed 1009</span></div>
+          <div class="palette"><span class="sw" style="background:#dcc8a0" title="beige"></span><span class="sw" style="background:#eb96b9" title="pink"></span></div>
+          <p class="prompt" title="a ivory and rose kurta set in chikankari cotton with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, pastel festive, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a ivory and rose kurta set in chikankari cotton with ornate hand embroidery and mirror work, traditional ethnic wear, intricate detailing, warm festive backdrop, soft golden lighting, pastel festive, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:40%"></div></div>
+            <span class="num">CLIP 24.9</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/10_formal.png" alt="Formal design" loading="lazy">
+          <span class="badge">Formal</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">formal / work</span>
+            <span class="seed">seed 1010</span></div>
+          <div class="palette"><span class="sw" style="background:#1e285a" title="navy"></span><span class="sw" style="background:#f0f0f0" title="white"></span></div>
+          <p class="prompt" title="a navy blue tailored suit in fine wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, power-dressing structured, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a navy blue tailored suit in fine wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, power-dressing structured, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:62%"></div></div>
+            <span class="num">CLIP 30.6</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/11_formal.png" alt="Formal design" loading="lazy">
+          <span class="badge">Formal</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">formal / work</span>
+            <span class="seed">seed 1011</span></div>
+          <div class="palette"><span class="sw" style="background:#808080" title="gray"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a slate gray blazer and trousers in pinstripe wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, double-breasted heritage, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a slate gray blazer and trousers in pinstripe wool, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, double-breasted heritage, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:50%"></div></div>
+            <span class="num">CLIP 27.5</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/12_formal.png" alt="Formal design" loading="lazy">
+          <span class="badge">Formal</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">formal / work</span>
+            <span class="seed">seed 1012</span></div>
+          <div class="palette"><span class="sw" style="background:#dcc8a0" title="beige"></span><span class="sw" style="background:#78502d" title="brown"></span></div>
+          <p class="prompt" title="a camel belted pantsuit in crepe, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, minimal monochrome, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a camel belted pantsuit in crepe, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, minimal monochrome, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:56%"></div></div>
+            <span class="num">CLIP 29.1</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/13_evening.png" alt="Evening design" loading="lazy">
+          <span class="badge">Evening</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">evening / party</span>
+            <span class="seed">seed 1013</span></div>
+          <div class="palette"><span class="sw" style="background:#32963c" title="green"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a emerald green A-line evening gown made of silk satin, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, haute couture drape, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a emerald green A-line evening gown made of silk satin, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, haute couture drape, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:50%"></div></div>
+            <span class="num">CLIP 27.5</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/14_evening.png" alt="Evening design" loading="lazy">
+          <span class="badge">Evening</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">evening / party</span>
+            <span class="seed">seed 1014</span></div>
+          <div class="palette"><span class="sw" style="background:#c81e1e" title="red"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a ruby red mermaid gown made of velvet, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, old-Hollywood glamour, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a ruby red mermaid gown made of velvet, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, old-Hollywood glamour, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:69%"></div></div>
+            <span class="num">CLIP 32.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/15_evening.png" alt="Evening design" loading="lazy">
+          <span class="badge">Evening</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">evening / party</span>
+            <span class="seed">seed 1015</span></div>
+          <div class="palette"><span class="sw" style="background:#141414" title="black"></span><span class="sw" style="background:#c8aa46" title="gold"></span></div>
+          <p class="prompt" title="a midnight black cocktail dress made of sequin mesh, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, art-deco sparkle, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a midnight black cocktail dress made of sequin mesh, graceful silhouette, refined tailoring, worn by a model, minimal studio backdrop, art-deco sparkle, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:65%"></div></div>
+            <span class="num">CLIP 31.2</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/16_bridal.png" alt="Bridal design" loading="lazy">
+          <span class="badge">Bridal</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">bridal</span>
+            <span class="seed">seed 1016</span></div>
+          <div class="palette"><span class="sw" style="background:#f0f0f0" title="white"></span><span class="sw" style="background:#dcc8a0" title="beige"></span></div>
+          <p class="prompt" title="a ivory white ball gown in lace and tulle, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, romantic cathedral train, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a ivory white ball gown in lace and tulle, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, romantic cathedral train, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:33%"></div></div>
+            <span class="num">CLIP 23.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/17_bridal.png" alt="Bridal design" loading="lazy">
+          <span class="badge">Bridal</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">bridal</span>
+            <span class="seed">seed 1017</span></div>
+          <div class="palette"><span class="sw" style="background:#eb96b9" title="pink"></span><span class="sw" style="background:#f0f0f0" title="white"></span></div>
+          <p class="prompt" title="a blush A-line bridal dress in organza, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, boho floral appliqué, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a blush A-line bridal dress in organza, delicate beadwork, romantic silhouette, bridal couture, luxurious detailing, soft dreamy lighting, elegant backdrop, boho floral appliqué, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:49%"></div></div>
+            <span class="num">CLIP 27.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/18_activewear.png" alt="Activewear design" loading="lazy">
+          <span class="badge">Activewear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">athletic</span>
+            <span class="seed">seed 1018</span></div>
+          <div class="palette"><span class="sw" style="background:#288282" title="teal"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a slate teal sports set in performance knit, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, seamless compression, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a slate teal sports set in performance knit, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, seamless compression, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:69%"></div></div>
+            <span class="num">CLIP 32.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/19_activewear.png" alt="Activewear design" loading="lazy">
+          <span class="badge">Activewear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">athletic</span>
+            <span class="seed">seed 1019</span></div>
+          <div class="palette"><span class="sw" style="background:#eb8c28" title="orange"></span><span class="sw" style="background:#eb96b9" title="pink"></span></div>
+          <p class="prompt" title="a coral leggings and crop in moisture-wicking lycra, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, retro 80s aerobics, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a coral leggings and crop in moisture-wicking lycra, sleek aerodynamic seams, active silhouette, athletic fit, bright clean studio, dynamic pose, retro 80s aerobics, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:49%"></div></div>
+            <span class="num">CLIP 27.3</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/20_outerwear.png" alt="Outerwear design" loading="lazy">
+          <span class="badge">Outerwear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1020</span></div>
+          <div class="palette"><span class="sw" style="background:#dcc8a0" title="beige"></span><span class="sw" style="background:#78502d" title="brown"></span></div>
+          <p class="prompt" title="a camel tan trench coat in gabardine, structured drape, belted waist, autumn street setting, natural light, longline belted trench, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a camel tan trench coat in gabardine, structured drape, belted waist, autumn street setting, natural light, longline belted trench, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:76%"></div></div>
+            <span class="num">CLIP 33.9</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="imgwrap">
+          <img src="images/21_outerwear.png" alt="Outerwear design" loading="lazy">
+          <span class="badge">Outerwear</span>
+        </div>
+        <div class="body">
+          <div class="row"><span class="occasion">casual / everyday</span>
+            <span class="seed">seed 1021</span></div>
+          <div class="palette"><span class="sw" style="background:#32963c" title="green"></span><span class="sw" style="background:#141414" title="black"></span></div>
+          <p class="prompt" title="a forest green puffer jacket in quilted nylon, structured drape, belted waist, autumn street setting, natural light, oversized puffer, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style">a forest green puffer jacket in quilted nylon, structured drape, belted waist, autumn street setting, natural light, oversized puffer, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style</p>
+          <div class="score">
+            <div class="bar"><div class="fill" style="width:29%"></div></div>
+            <span class="num">CLIP 22.2</span>
+          </div>
+        </div>
+      </article>
+  </main>
+  <footer>Generated by the AI-Powered Fashion Design Assistant. Each design lists its
+    occasion, color palette, prompt, and CLIP text-image alignment score.</footer>
+</body>
+</html>

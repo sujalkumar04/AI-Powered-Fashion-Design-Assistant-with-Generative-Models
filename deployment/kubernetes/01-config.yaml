@@ -1,0 +1,31 @@
+# Shared environment + secrets for all services.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fashion-config
+  namespace: fashion
+data:
+  REDIS_URL: "redis://redis:6379"
+  OUTPUT_DIR: "/app/data/processed/outputs"
+  UPLOAD_DIR: "/app/data/processed/uploads"
+  CHROMA_DIR: "/app/data/processed/chroma"
+  FASHION_CHROMA_DIR: "/app/data/processed/chroma"
+  HF_HOME: "/app/models/hf"
+  PYTHONPATH: "/app"
+  RATE_LIMIT_PER_MINUTE: "20"
+  ENABLE_NSFW_FILTER: "true"
+  ENABLE_WATERMARK: "true"
+  WATERMARK_TEXT: "AI Generated"
+---
+# Placeholder secret — replace values before applying (or manage via a
+# sealed-secret / external-secrets operator). Empty values are tolerated.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: fashion-secrets
+  namespace: fashion
+type: Opaque
+stringData:
+  HUGGINGFACE_TOKEN: ""
+  ANTHROPIC_API_KEY: ""
+  WANDB_API_KEY: ""

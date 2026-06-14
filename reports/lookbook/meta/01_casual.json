@@ -1,0 +1,21 @@
+{
+  "id": "01_casual",
+  "label": "Casual",
+  "template": "streetwear",
+  "prompt": "a sage green oversized t-shirt dress in cotton jersey, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, minimalist everyday, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+  "clip_caption": "sage green oversized t-shirt dress, casual fashion",
+  "clip_score": 33.75,
+  "color_palette": [
+    "olive",
+    "beige"
+  ],
+  "occasion": "casual / everyday",
+  "fabric": "cotton jersey",
+  "style_modifier": "minimalist everyday",
+  "seed": 1001,
+  "image_file": "images/01_casual.png",
+  "metadata": {
+    "mock": true
+  }
+}

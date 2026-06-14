@@ -1,0 +1,38 @@
+# ============================================================
+# GPU passthrough override.
+#
+# Reserves host NVIDIA GPUs for the services that run models.
+# Use TOGETHER with the base file and build CUDA torch wheels:
+#
+#   TORCH_VARIANT=cu121 docker compose \
+#       -f docker-compose.yml -f docker-compose.gpu.yml up --build
+#
+# Limit to specific GPUs by setting NVIDIA_VISIBLE_DEVICES (e.g. "0,1")
+# and `count` accordingly. Requires the NVIDIA Container Toolkit.
+# ============================================================
+
+x-gpu: &gpu
+  environment:
+    NVIDIA_VISIBLE_DEVICES: ${NVIDIA_VISIBLE_DEVICES:-all}
+    NVIDIA_DRIVER_CAPABILITIES: compute,utility
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: ${GPU_COUNT:-all}
+            capabilities: [gpu]
+
+services:
+  # The Celery worker does the heavy SDXL / ControlNet generation.
+  worker:
+    <<: *gpu
+
+  # Gradio runs generation in-process too, so it also needs the GPU.
+  gradio:
+    <<: *gpu
+
+  # Style retrieval (CLIP) benefits from a GPU but runs on CPU if omitted.
+  # Uncomment to give the API a GPU as well:
+  # api:
+  #   <<: *gpu

@@ -1,0 +1,21 @@
+{
+  "id": "12_formal",
+  "label": "Formal",
+  "template": "formal",
+  "prompt": "a camel belted pantsuit in crepe, crisp business silhouette, structured shoulders, sharp tailoring, clean editorial studio, soft key light, minimal monochrome, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly",
+  "clip_caption": "camel belted pantsuit, formal fashion",
+  "clip_score": 29.06,
+  "color_palette": [
+    "beige",
+    "brown"
+  ],
+  "occasion": "formal / work",
+  "fabric": "crepe",
+  "style_modifier": "minimal monochrome",
+  "seed": 1012,
+  "image_file": "images/12_formal.png",
+  "metadata": {
+    "mock": true
+  }
+}

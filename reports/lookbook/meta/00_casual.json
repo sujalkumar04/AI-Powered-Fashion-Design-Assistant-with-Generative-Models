@@ -1,0 +1,21 @@
+{
+  "id": "00_casual",
+  "label": "Casual",
+  "template": "streetwear",
+  "prompt": "a washed indigo denim jacket and tee in soft denim, relaxed layered fit, urban edge, streetwear lookbook, concrete urban backdrop, overcast daylight, relaxed weekend fit, full-body fashion editorial photograph, professional studio lighting, sharp focus, high detail fabric texture, photorealistic, 8k, vogue style",
+  "negative_prompt": "deformed, disfigured, bad anatomy, extra limbs, extra fingers, fused fingers, mutated hands, missing limbs, asymmetric body, blurry, low quality, low resolution, jpeg artifacts, grainy, watermark, signature, text, logo, wrinkled fabric defects, warped clothing, floating clothes, bad proportions, cropped, out of frame, duplicate, ugly, formal gown, ballgown, frilly, lace",
+  "clip_caption": "washed indigo denim jacket and tee, casual fashion",
+  "clip_score": 31.93,
+  "color_palette": [
+    "navy",
+    "white"
+  ],
+  "occasion": "casual / everyday",
+  "fabric": "soft denim",
+  "style_modifier": "relaxed weekend fit",
+  "seed": 1000,
+  "image_file": "images/00_casual.png",
+  "metadata": {
+    "mock": true
+  }
+}
